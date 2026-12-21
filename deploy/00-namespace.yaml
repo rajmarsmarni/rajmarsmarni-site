@@ -1,0 +1,9 @@
+# Written by tools/render.py from site/ and tools/site.json; do not edit by hand.
+---
+{
+ "apiVersion": "v1",
+ "kind": "Namespace",
+ "metadata": {
+  "name": "rajmarsmarni"
+ }
+}

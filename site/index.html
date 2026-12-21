@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raj Mars Marni</title>
+<meta name="claude:search" content="A personal portfolio website for a cloud, Kubernetes and AI infrastructure architect. Visitors pick a lens such as AI infrastructure, AWS AI/ML, Azure, Kubernetes, DevOps, data, full-stack or aviation, then drill from an interactive technology stack down to skills, projects and a 256-GPU reference architecture. Dark, technical look with a layered stack diagram, cloud matrix and career timeline. Also known as an online resume or CV site.">
+<meta name="description" content="Raj Mars Marni — Principal Cloud, Kubernetes and AI Infrastructure Architect. Explore skills from AI applications down to GPU silicon.">
+<link rel="canonical" href="https://rajmarsmarni.com/">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="artifact-thumbnail" href="og-image.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Raj Mars Marni">
+<meta property="og:url" content="https://rajmarsmarni.com/">
+<meta property="og:title" content="Raj Mars Marni — Principal Cloud, Kubernetes & AI Infrastructure Architect">
+<meta property="og:description" content="25+ years designing cloud and enterprise systems, from AI applications and agents down to GPU fabrics and silicon. Explore the full stack, eight clouds and a 256-GPU AI factory design.">
+<meta property="og:image" content="https://rajmarsmarni.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Raj Mars Marni — Principal Cloud, Kubernetes and AI Infrastructure Architect">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Raj Mars Marni — Principal Cloud, Kubernetes & AI Infrastructure Architect">
+<meta name="twitter:description" content="From AI agents down to GPU silicon: cloud, Kubernetes and AI infrastructure architecture.">
+<meta name="twitter:image" content="https://rajmarsmarni.com/og-image.png">
+<meta name="author" content="Raj Mars Marni">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Raj Mars Marni","url":"https://rajmarsmarni.com/","email":"mailto:rajmarsmarni@gmail.com","jobTitle":"Principal Cloud, Kubernetes & AI Infrastructure Architect","image":"https://rajmarsmarni.com/raj-mars-marni.jpg","sameAs":["https://www.linkedin.com/in/rajmarsmarni","https://github.com/rajmarsmarni","https://x.com/rajmarsmarni","https://huggingface.co/rajmarsmarni","https://rajmarsmarni.substack.com","https://medium.com/@rajmarsmarni"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b1f22;--bg2:#0f272b;--pan:#13302f;--line:#24484a;--ink:#e9f4f1;--mut:#a3bdb8;--mint:#7ef0cf;--mint2:#2f8f7a;--coral:#ff7a59}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,3.6vw,44px)}h3{font-size:20px}
+a{color:var(--mint)}button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--coral);outline-offset:2px}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}.in{max-width:1240px;margin:0 auto}
+.lede{color:var(--mut);max-width:68ch;margin:10px 0 26px}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:rgba(11,31,34,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .in{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:none}
+nav b{font-family:"Space Grotesk";font-size:18px;white-space:nowrap}
+nav .lk{display:flex;gap:18px;margin-left:auto}
+nav .lk a{color:var(--mut);text-decoration:none;white-space:nowrap;padding:10px 0;font-size:15px}
+nav .lk a:hover{color:var(--ink)}
+@media(max-width:760px){nav .in{flex-wrap:wrap;row-gap:0;padding-bottom:4px}nav .lk{order:3;flex:1 0 100%;margin-left:0;overflow-x:auto;scrollbar-width:none}nav .lk::-webkit-scrollbar{display:none}.sb{margin-left:auto}}
+nav .lk a{position:relative;transition:color .2s;flex:none}
+nav .lk a.act{color:var(--ink)}
+nav .lk a.act::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;border-radius:2px;background:linear-gradient(90deg,#2f80ed,#8b5cf6,#eb5757,#f2c94c,#2dd4bf,#27ae60)}
+.sb{flex:none;display:flex;align-items:center;gap:8px;background:var(--pan);border:1px solid var(--line);border-radius:9px;padding:8px 12px;min-height:40px;color:var(--mut);cursor:pointer;font-size:14px}
+.sb kbd{font:12px Inter,sans-serif;border:1px solid var(--line);border-radius:5px;padding:1px 6px}
+@media(max-width:640px){.sb span{display:none}}
+/* progress bar */
+.pg-track{position:absolute;left:0;right:0;bottom:-5px;height:5px;background:rgba(255,255,255,.07)}
+.pg-fill{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,#2f80ed,#8b5cf6,#eb5757,#f2c94c,#2dd4bf,#27ae60);background-size:100vw 100%;background-repeat:no-repeat}
+.pg-tip{position:absolute;top:50%;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:#fff;box-shadow:0 0 10px 3px rgba(255,255,255,.7);opacity:0;transition:opacity .3s}
+.pg-tip.on{opacity:1}
+</style>
+<nav><div class="in"><b>Raj Mars Marni</b><div class="lk scroll" id="nl"><a href="#stack">Stack</a><a href="#clouds">Clouds</a><a href="#data">Data</a><a href="#experience">Experience</a><a href="#factory">AI factory</a><a href="#work">Work</a><a href="#contact">Contact</a></div><button class="sb" id="sbtn" type="button" aria-label="Search the site">⌕ <span>Search</span> <kbd>/</kbd></button></div>
+<div class="pg-track" aria-hidden="true"><div class="pg-fill" id="pgf"></div><i class="pg-tip" id="pgt"></i></div></nav>
+
+<style>
+/* status bar */
+.stb{position:fixed;left:0;right:0;bottom:0;z-index:25;display:flex;align-items:center;gap:14px;padding:6px max(2vw,12px);background:rgba(8,22,24,.95);border-top:1px solid var(--line);font-size:13px;color:var(--mut)}
+.stb .loc{color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stb .loc em{font-style:normal;color:var(--mint)}
+.stb .sp{margin-left:auto;display:flex;align-items:center;gap:14px;white-space:nowrap}
+.stb button{background:transparent;border:1px solid var(--line);border-radius:7px;color:var(--ink);padding:5px 10px;min-height:32px;cursor:pointer;font-size:13px}
+.stb #topb{opacity:.35;pointer-events:none;transition:opacity .2s}.stb #topb.on{opacity:1;pointer-events:auto}
+@media(max-width:520px){.stb .rt{display:none}}
+body{padding-bottom:46px}
+/* sections list */
+.toc{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:15;display:none;flex-direction:column;gap:2px;font-size:13px;border-left:1px solid var(--line)}
+@media(min-width:1560px){.toc{display:flex}}
+.toc a{color:var(--mut);text-decoration:none;padding:5px 12px;margin-left:-1px;border-left:2px solid transparent;transition:all .2s}
+.toc a.act{color:var(--ink);border-left-color:var(--mint)}
+.toc a.act::before{content:"→ ";color:var(--mint)}
+/* section labels + anchors */
+.lab{display:inline-block;font-size:14px;font-weight:600;color:var(--mint);margin-bottom:12px;padding-bottom:6px;position:relative}
+.lab::after{content:"";position:absolute;left:0;bottom:0;width:36px;height:2px;border-radius:2px;background:var(--mut);opacity:.6}
+h2 .hk{margin-left:10px;font-size:.6em;color:var(--mut);text-decoration:none;opacity:0;transition:opacity .2s}
+h2:hover .hk,.hk:focus{opacity:1}
+/* reveal */
+.rv{transition:opacity .7s ease,transform .7s ease}
+.rv.pre{opacity:.15;transform:translateY(18px)}
+</style>
+<div class="toc" id="toc" aria-label="Sections"></div>
+<div class="stb" role="status"><span class="loc" id="loc">raj-mars-marni / <em>overview</em></span><span class="sp"><span class="rt" id="rt">~5 min read</span><span id="pct">0%</span><button type="button" id="topb">↑ Top</button></span></div>
+
+<style>
+.hero{position:relative;background:radial-gradient(1200px 600px at 85% 20%,#14423f 0,transparent 60%),var(--bg);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:44px 44px;opacity:.25;mask-image:linear-gradient(180deg,#000,transparent 85%)}
+.hg{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:start}
+@media(max-width:860px){.hg{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(38px,5.4vw,64px);letter-spacing:-.01em}
+.role{font-size:clamp(18px,2vw,22px);color:var(--mint);margin:12px 0 0;font-weight:500}
+#lsum{color:var(--mut);margin:14px 0 22px;max-width:60ch}
+.hands{display:flex;gap:18px;align-items:flex-start;margin-top:14px;padding:16px 18px;border:1px solid #2b5c56;border-radius:12px;background:linear-gradient(135deg,rgba(29,74,71,.6),rgba(19,48,47,.35))}
+.hands .kb{flex:none;width:104px;height:auto;margin-top:2px}
+.hands h3{font-size:18px;margin:0 0 6px;line-height:1.25}
+.hands p{margin:0 0 8px;color:var(--mut);font-size:15px}
+.hands a{font-weight:600;text-decoration:none}.hands a:hover{text-decoration:underline}
+.kb g rect{transition:fill .12s ease-out}.kb g rect.on{fill:#7ef0cf;transition:none}
+.oss{margin-top:26px}
+.oss h3{font-size:18px;margin:0 0 12px;color:var(--ink)}
+.og{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:760px){.og{grid-template-columns:minmax(0,1fr)}}
+.oc{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:rgba(19,48,47,.55);display:flex;flex-direction:column;gap:8px}
+.ot{display:flex;align-items:center;gap:10px}.ot b{font-family:"Space Grotesk",Inter,sans-serif;font-size:20px}
+.live{font-size:12px;font-weight:600;color:#062420;background:#27ae60;border-radius:999px;padding:2px 9px}
+.oc p{margin:0;color:var(--mut);font-size:15px;flex:1}.oc em{font-style:normal;color:var(--ink)}
+.ol{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:14px}.ol a{font-weight:600}
+.soon{color:var(--mut);border:1px dashed #6b8f89;border-radius:6px;padding:1px 8px}
+.hrow{position:relative;margin-top:clamp(24px,3vw,36px)}.hrow .hands{margin-top:0;align-items:center;padding:18px 22px}.hrow .hands p{max-width:none}
+.hrow .hands .kb{width:120px}
+@media(max-width:520px){.hands{flex-direction:column;gap:12px}.hands .kb{width:88px}}
+
+.clr{display:inline-block;margin:12px 0 0;padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:rgba(19,48,47,.7);font-size:14px;color:var(--ink)}
+.lens{display:flex;flex-wrap:wrap;gap:8px}
+.lens button{background:transparent;border:1px solid var(--line);border-radius:999px;padding:10px 14px;min-height:44px;cursor:pointer;color:var(--mut);font-size:14px}
+.lens button:hover{border-color:var(--mint2);color:var(--ink)}
+.lens button[aria-pressed=true]{background:var(--mint);border-color:var(--mint);color:#062420;font-weight:600}
+.lbl{font-size:14px;color:var(--mut);margin:0 0 8px}
+.dots{display:flex;align-items:center;gap:6px;margin-top:10px}
+.dots button{border:0;background:transparent;padding:14px 5px;cursor:pointer;line-height:0}
+.dots i{display:block;width:10px;height:10px;border-radius:5px;background:#2d5552;overflow:hidden;transition:width .3s,background .3s}
+.dots button:hover i{background:#4b7f79}
+.dots button.on i{width:38px}
+.dots b{display:block;height:100%;width:0;background:linear-gradient(90deg,#2f80ed,#8b5cf6,#eb5757,#f2c94c,#2dd4bf,#27ae60)}
+.dots button.on b{animation:dfill 6s linear forwards}
+.dots.pause button.on b,.dots.off button.on b{animation-play-state:paused}
+.dots.stop button.on b{animation:none;width:100%}
+@keyframes dfill{to{width:100%}}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px;border-top:1px solid var(--line);padding-top:18px}
+@media(max-width:520px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stats b{display:block;font-family:"Space Grotesk";font-size:clamp(24px,3vw,32px);color:var(--ink)}
+.stats span{font-size:13px;color:var(--mut)}
+/* stack picture */
+.pic{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:8px;position:relative}
+.pil{writing-mode:vertical-rl;transform:rotate(180deg);background:var(--pan);border:1px solid var(--line);border-radius:10px;cursor:pointer;font-size:14px;color:var(--mut);padding:10px 0}
+#pil-r{transform:none}
+.sl{display:flex;flex-direction:column;gap:5px}
+.sl button{position:relative;display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;background:linear-gradient(90deg,#16363a,#112b2e);border:1px solid var(--line);border-radius:8px;padding:9px 14px;min-height:40px;cursor:pointer;font-size:15px;color:var(--mut);transition:all .25s}
+.sl button small{font-size:13px;opacity:.75;white-space:nowrap}
+@media(max-width:440px){.sl button small{display:none}}
+.sl button.on,.pil.on{color:var(--ink);border-color:var(--mint2);background:linear-gradient(90deg,#1d4a47,#143a39)}
+.sl button.on::before{content:"";position:absolute;left:-1px;top:6px;bottom:6px;width:3px;border-radius:3px;background:var(--mint)}
+.sl button.sel{outline:2px solid var(--coral);outline-offset:1px}
+.sl button:hover{color:var(--ink)}
+.cap{display:flex;justify-content:space-between;font-size:13px;color:var(--mut);margin:0 52px 8px}
+.pkt{position:absolute;left:50%;top:0;width:8px;height:8px;border-radius:50%;background:var(--coral);box-shadow:0 0 12px var(--coral);animation:fall 5s linear infinite;pointer-events:none}
+@keyframes fall{0%{top:2%;opacity:0}8%{opacity:1}92%{opacity:1}100%{top:97%;opacity:0}}
+</style>
+<style>
+.term{background:#071315;border:1px solid var(--line);border-radius:12px;margin-bottom:18px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.term .tb{display:flex;align-items:center;gap:6px;padding:8px 12px;background:#0e2427;border-bottom:1px solid var(--line);font-size:12px;color:var(--mut)}
+.term .tb i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.term pre{margin:0;padding:12px 14px;font:13.5px/1.6 "JetBrains Mono",ui-monospace,Menlo,monospace;color:#cfe9e3;white-space:pre-wrap;min-height:7.2em;box-sizing:border-box;overflow:hidden}
+.term .pr{color:var(--mint)}.term .ok{color:#27ae60}
+.cur{display:inline-block;width:8px;height:1.05em;vertical-align:-2px;background:var(--mint);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+</style>
+<header class="band hero" id="top"><div class="in hg">
+ <div>
+  <h1>Raj Mars Marni</h1>
+  <p class="role" id="lrole">Principal Cloud, Kubernetes &amp; AI Infrastructure Architect</p>
+  <p id="lsum">25+ years designing cloud and enterprise systems, from AI applications and agents down to GPU fabrics and silicon.</p>
+  <p class="lbl">View my work through a lens</p>
+  <div class="lens" id="lens" role="group" aria-label="Choose a lens"></div>
+  <div class="dots" id="dots" aria-label="Lens tour"></div>
+  <div class="stats">
+   <div><b>25+</b><span>years in architecture and technology leadership</span></div>
+   <div><b>8</b><span>cloud platforms, including GovCloud</span></div>
+   <div><b>2015</b><span>Kubernetes, hands-on since</span></div>
+   <div><b>256</b><span>GPU reference AI factory design</span></div>
+  </div>
+  <p class="clr" style="margin-top:18px">U.S. citizen · Previously held a U.S. government security clearance · Eligible for reinstatement with sponsorship</p>
+ </div>
+ <div>
+  <div class="term" aria-label="Terminal showing the selected lens"><div class="tb"><i style="background:#eb5757"></i><i style="background:#f2c94c"></i><i style="background:#27ae60"></i><span style="margin-left:8px">mars@k8ai — zsh</span></div><pre id="tty"></pre></div>
+  <div class="cap"><span>Application</span><span>Silicon</span></div>
+  <div class="pic">
+   <button class="pil" id="pil-l" data-l="sec">Security &amp; compliance</button>
+   <div class="sl" id="sl"></div>
+   <button class="pil" id="pil-r" data-l="ops">Automation &amp; observability</button>
+   <i class="pkt" aria-hidden="true"></i>
+  </div>
+ </div>
+</div>
+<div class="in hrow"><div class="hands"><svg class="kb" viewBox="0 0 124 66" aria-hidden="true"><rect x="1" y="1" width="122" height="64" rx="9" fill="#13302f" stroke="#2f8f7a" stroke-width="1.5"/><g fill="#24504c"><rect x="8" y="10" width="9" height="9" rx="2"/><rect x="19" y="10" width="9" height="9" rx="2"/><rect x="30" y="10" width="9" height="9" rx="2"/><rect x="41" y="10" width="9" height="9" rx="2"/><rect x="52" y="10" width="9" height="9" rx="2"/><rect x="63" y="10" width="9" height="9" rx="2"/><rect x="74" y="10" width="9" height="9" rx="2"/><rect x="85" y="10" width="9" height="9" rx="2"/><rect x="96" y="10" width="9" height="9" rx="2"/><rect x="107" y="10" width="9" height="9" rx="2"/><rect x="12" y="22" width="9" height="9" rx="2"/><rect x="23" y="22" width="9" height="9" rx="2"/><rect x="34" y="22" width="9" height="9" rx="2"/><rect x="45" y="22" width="9" height="9" rx="2"/><rect x="56" y="22" width="9" height="9" rx="2"/><rect x="67" y="22" width="9" height="9" rx="2"/><rect x="78" y="22" width="9" height="9" rx="2"/><rect x="89" y="22" width="9" height="9" rx="2"/><rect x="100" y="22" width="9" height="9" rx="2"/><rect x="16" y="34" width="9" height="9" rx="2"/><rect x="27" y="34" width="9" height="9" rx="2"/><rect x="38" y="34" width="9" height="9" rx="2"/><rect x="49" y="34" width="9" height="9" rx="2"/><rect x="60" y="34" width="9" height="9" rx="2"/><rect x="71" y="34" width="9" height="9" rx="2"/><rect x="82" y="34" width="9" height="9" rx="2"/><rect x="93" y="34" width="9" height="9" rx="2"/><rect class="sp" x="30" y="47" width="64" height="9" rx="2"/></g><rect x="10" y="60" width="104" height="2.5" rx="1.2" fill="url(#kbg)"/><defs><linearGradient id="kbg"><stop offset="0" stop-color="#2f80ed"/><stop offset=".2" stop-color="#8b5cf6"/><stop offset=".4" stop-color="#eb5757"/><stop offset=".6" stop-color="#f2c94c"/><stop offset=".8" stop-color="#2dd4bf"/><stop offset="1" stop-color="#27ae60"/></linearGradient></defs></svg><div><h3>Hands-on architect — I build what I design.</h3><p>I write the code, stand up the clusters and debug alongside my colleagues, working side by side with the team. Happy to prove it live: pick any skill on this page and I'll demo it over a Zoom screen share.</p><a href="#contact">Request a live session →</a></div></div><div class="oss"><h3>Open source, ongoing — built for the community</h3><div class="og"><div class="oc"><div class="ot"><b>Polyclave</b><span class="live">Ongoing</span></div><p><em>Open-source multi-model AI research platform.</em> A “council” of models from U.S. labs and open-weight models examines and cross-checks the same brief. It runs on Kubernetes (DigitalOcean now; AWS EKS, Azure AKS and Google GKE next), and v0.1.0 is public.</p><div class="ol"><a href="https://polyclave.com" target="_blank" rel="noopener noreferrer">polyclave.com</a><a href="https://github.com/polyclave/polyclave" target="_blank" rel="noopener noreferrer">GitHub: polyclave/polyclave</a></div></div><div class="oc"><div class="ot"><b>k8or-os</b><span class="live">Ongoing</span></div><p><em>Lean custom node OS for AI and GPU Kubernetes nodes.</em> Built on upstream Talos Linux, with k8or extensions for GPU readiness, RDMA fabric and host-level diagnostics. Design docs are public; work in progress.</p><div class="ol"><a href="https://k8or.com" target="_blank" rel="noopener noreferrer">k8or.com</a><a href="https://github.com/k8or/k8or-os" target="_blank" rel="noopener noreferrer">GitHub: k8or/k8or-os</a></div></div></div></div></div>
+</header>
+
+<style>
+#stack{background:var(--bg2)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.tabs button{flex:none;background:transparent;border:1px solid var(--line);border-radius:999px;padding:9px 14px;min-height:44px;cursor:pointer;color:var(--mut);font-size:14px;transition:border-color .2s,color .2s}
+.tabs button:hover{border-color:var(--mint2);color:var(--ink)}
+.tabs button.on{border-color:var(--mint2);color:var(--ink)}
+.tabs button[aria-selected=true]{background:var(--mint);color:#062420;border-color:var(--mint);font-weight:600}
+.srch{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.srch input{flex:1 1 280px;font-size:16px;background:var(--bg);border:1px solid var(--line);border-radius:10px;color:var(--ink);padding:12px 14px;min-height:46px}
+.key{font-size:13px;color:var(--mut);display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:6px;border-radius:7px;padding:6px 10px;font-size:14px;line-height:1.3;background:#1a3f3c;border:1px solid #2b5c56;color:var(--ink)}
+.chip.f{background:transparent;border:1px dashed #6b8f89;color:var(--mut)}
+.chip i{font-style:normal;font-size:12px;color:var(--mint)}.chip.f i{color:var(--mut)}
+.pnl{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;background:var(--pan);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,32px)}
+@media(max-width:860px){.pnl{grid-template-columns:minmax(0,1fr)}}
+.pnl h3{font-size:clamp(24px,2.6vw,32px)}
+.pnl .ds{color:var(--mut);margin:8px 0 18px}
+.grp{margin-bottom:16px}.grp p{margin:0 0 8px;font-size:14px;color:var(--mut);font-weight:600}
+.cl{display:flex;flex-wrap:wrap;gap:6px}
+.ev{border-left:1px solid var(--line);padding-left:22px}
+@media(max-width:860px){.ev{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:18px}}
+.ev ul{margin:0;padding-left:18px}.ev li{margin-bottom:8px;color:var(--mut)}.ev li b{color:var(--ink);font-weight:600}
+#qr{display:none;margin-bottom:18px}
+#qr.show{display:block}
+#qr .cl button{cursor:pointer}
+.n{font-size:13px;color:var(--mut)}
+</style>
+<section class="band" id="stack"><div class="in">
+ <div class="lab">The stack</div>
+ <h2>From AI agents down to GPU silicon</h2>
+ <p class="lede">Each layer lists what I have built, with where I built it. Pick a layer, or search every skill at once. Layers outlined in mint are the ones that matter most for the lens you chose.</p>
+ <div class="srch">
+  <input id="q" type="search" placeholder="Search skills — try NCCL, Bedrock, ExpressRoute, Cassandra" aria-label="Search skills" autocomplete="off">
+  <div class="key"><span class="chip"><i>●</i>Hands-on</span>built, deployed or debugged in a named role <span class="chip f"><i>○</i>Architecture familiarity</span>studied and designed against</div>
+ </div>
+ <div id="qr"></div>
+ <div class="tabs" id="tabs" role="tablist" aria-label="Stack layers"></div>
+ <div class="pnl" id="pnl" role="tabpanel"></div>
+</div></section>
+
+<style>
+.cg{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:24px}
+@media(max-width:760px){.cg{grid-template-columns:minmax(0,1fr)}}
+.cls{display:flex;flex-direction:column;gap:6px}
+@media(max-width:760px){.cls{flex-direction:row;overflow-x:auto}}
+.cls button{flex:none;display:flex;justify-content:space-between;gap:10px;text-align:left;background:var(--pan);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-height:48px;cursor:pointer;font-size:16px}
+.cls button small{color:var(--mut);font-size:13px}
+.cls button[aria-selected=true]{border-color:var(--mint);box-shadow:inset 3px 0 0 var(--mint)}
+.cd{background:var(--pan);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,30px)}
+.cd h3{font-size:28px}.cd p{color:var(--mut);margin:6px 0 16px}
+.bar{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;margin-top:22px}
+.bar div{height:8px;border-radius:4px;background:var(--line)}
+</style>
+<section class="band" id="clouds"><div class="in">
+ <div class="lab">Clouds</div>
+ <h2>Eight clouds, one architecture practice</h2>
+ <p class="lede">I design for portability first — Kubernetes, Terraform and APIs as the common layer — and then use each provider's native services where they earn their place.</p>
+ <div class="cg"><div class="cls" id="cls" role="tablist" aria-label="Cloud platforms"></div><div class="cd" id="cd" role="tabpanel"></div></div>
+</div></section>
+
+<style>
+#data{background:var(--bg2)}
+.gens{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;align-items:end}
+@media(max-width:760px){.gens{grid-template-columns:minmax(0,1fr)}}
+.gen{background:var(--pan);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.gen b{font-family:"Space Grotesk";font-size:30px;color:var(--mint)}
+.gen h3{font-size:18px}
+.gen p{margin:0;font-size:14px;color:var(--mut)}
+.dx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+@media(max-width:760px){.dx{grid-template-columns:minmax(0,1fr)}}
+.dx h3{font-size:17px;margin-bottom:8px}
+</style>
+<section class="band" id="data"><div class="in">
+ <div class="lab">Data</div>
+ <h2>Five generations of databases, all in production</h2>
+ <p class="lede">From DB2 and normalized warehouses to vector stores feeding RAG — and the pipelines, governance and streaming that connect them.</p>
+ <div class="gens" id="gens"></div>
+ <div class="dx" id="dx"></div>
+</div></section>
+
+<style>
+.axis{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:16px;margin-bottom:6px;font-size:13px;color:var(--mut)}
+.axis div:last-child{display:flex;justify-content:space-between}
+@media(max-width:760px){.axis{display:none}}
+.job{border-top:1px solid var(--line);padding:22px 0}
+.jh{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:16px;align-items:center}
+@media(max-width:760px){.jh{grid-template-columns:minmax(0,1fr)}}
+.jh .dt{font-size:14px;color:var(--mut)}
+.trk{position:relative;height:10px;background:#12302f;border-radius:5px}
+.trk span{position:absolute;top:0;height:100%;border-radius:5px;background:var(--mint2)}
+.job.hit .trk span{background:var(--mint)}
+.job h3{margin:12px 0 2px;font-size:22px}
+.org{color:var(--mint);font-size:15px}.cli{color:var(--mut);font-size:14px;margin-top:2px}
+.prj{margin-top:14px}
+.prj h4{margin:0 0 4px;font-size:15px;font-weight:600}
+.prj ul{margin:0;padding-left:18px;color:var(--mut)}.prj li{margin:3px 0}
+details.more{margin-top:12px}
+details.more summary{cursor:pointer;color:var(--mint);font-size:14px;min-height:44px;display:flex;align-items:center}
+</style>
+<section class="band" id="experience"><div class="in">
+ <div class="lab">Career</div>
+ <h2>Experience</h2>
+ <p class="lede" id="xl">Work matching your lens is shown first in each role; the rest is one click away.</p>
+ <div class="axis"><div></div><div><span>1998</span><span>2005</span><span>2012</span><span>2019</span><span>2026</span></div></div>
+ <div id="jobs"></div>
+</div></section>
+
+<style>
+#factory{background:var(--bg2)}
+.fg{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:900px){.fg{grid-template-columns:minmax(0,1fr)}}
+.fsvg{background:#0a1a1c;border:1px solid var(--line);border-radius:16px;padding:10px}
+.fsvg svg{width:100%;height:auto;display:block}
+.fsvg text{font-family:Inter,sans-serif;fill:var(--mut);font-size:13px}
+.fsvg .z{transition:opacity .3s}
+.fsvg.dim .z{opacity:.22}.fsvg.dim .z.on{opacity:1}
+.ft{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.ft button{background:transparent;border:1px solid var(--line);border-radius:8px;padding:8px 11px;min-height:44px;cursor:pointer;color:var(--mut);font-size:14px}
+.ft button[aria-selected=true]{background:var(--coral);border-color:var(--coral);color:#2a0d05;font-weight:600}
+#fd h3{font-size:24px;margin-bottom:10px}#fd ul{margin:0;padding-left:18px;color:var(--mut)}#fd li{margin-bottom:8px}
+.quote{margin-top:18px;padding:14px 16px;border-left:3px solid var(--coral);background:var(--pan);border-radius:0 10px 10px 0;color:var(--ink)}
+</style>
+<section class="band" id="factory"><div class="in">
+ <div class="lab">Deep dive</div>
+ <h2>A 256-GPU AI factory</h2>
+ <p class="lede">My reference architecture for large-scale distributed training. GPUs, fabric, storage and schedulers are co-designed — if the network or I/O stalls, the whole factory stalls. Pick a layer to see the design decisions.</p>
+ <div class="fg">
+  <div class="fsvg" id="fsvg">
+   <svg viewBox="0 0 800 470" role="img" aria-label="Diagram of a 256-GPU cluster: spine and leaf switches, eight pods of GPU nodes, a storage tier and a scheduler">
+    <defs><linearGradient id="sw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b6b62"/><stop offset="1" stop-color="#18403c"/></linearGradient>
+    <linearGradient id="gp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ef0cf"/><stop offset="1" stop-color="#3aa98f"/></linearGradient></defs>
+    <g class="z" data-z="fab" id="links"></g>
+    <g class="z" data-z="fab" id="sp"></g>
+    <g class="z" data-z="fab" id="lf"></g>
+    <g class="z" data-z="gpu" id="nd"></g>
+    <g class="z" data-z="sto" id="st"></g>
+    <g class="z" data-z="orc"><rect x="20" y="440" width="760" height="24" rx="6" fill="#ff7a59" opacity=".18" stroke="#ff7a59"/><text x="400" y="457" text-anchor="middle" style="fill:#ffd2c4">Slurm or Kubernetes + Volcano / Kueue — gang scheduling, quota-aware admission</text></g>
+    <text x="20" y="22">Spine — non-blocking Clos, 200–400 Gb/s per node</text>
+    <text x="20" y="118">Leaf</text>
+    <text x="20" y="178">GPU pods — each 4 nodes × 8 H100 = 32 GPUs</text>
+   </svg>
+  </div>
+  <div><div class="ft" id="ft" role="tablist" aria-label="AI factory layers"></div><div id="fd" role="tabpanel"></div></div>
+ </div>
+</div></section>
+
+<style>
+.pg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media(max-width:960px){.pg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.pg{grid-template-columns:minmax(0,1fr)}}
+.pc{background:var(--pan);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.pc h3{font-size:20px}.pc p{margin:0;color:var(--mut);font-size:15px;flex:1}
+.pc a{font-size:14px}
+.pp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 28px;margin-top:34px}
+@media(max-width:760px){.pp{grid-template-columns:minmax(0,1fr)}}
+.pp div{border-top:1px solid var(--line);padding:14px 0}
+.pp b{display:block;font-weight:600}.pp span{color:var(--mut);font-size:15px}
+.clients{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:16px}
+@media(max-width:900px){.clients{grid-template-columns:minmax(0,1fr)}}
+.cg2 h4{margin:0 0 10px;font-size:16px;font-weight:600;color:var(--mint)}.cg2 h4 small{color:var(--mut);font-weight:400;font-size:13px;margin-left:4px}
+.cl2{display:flex;flex-wrap:wrap;gap:8px 10px}
+.cl2 span{border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px;color:var(--mut)}
+</style>
+<section class="band" id="work"><div class="in">
+ <div class="lab">Work</div>
+ <h2>Platforms I build and publish</h2>
+ <p class="lede">Alongside client work, I build my own platforms and publish what I learn.</p>
+ <div class="pg" id="pg"></div>
+ <h3 style="margin-top:44px;font-size:26px">Technical papers</h3>
+ <div class="pp" id="pp"></div>
+ <h3 style="margin-top:44px;font-size:26px">Clients I have delivered for</h3>
+ <div class="clients" id="clients"></div>
+</div></section>
+
+<style>
+#edu{background:var(--bg2)}
+.eg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+@media(max-width:760px){.eg{grid-template-columns:minmax(0,1fr)}}
+.eg ul{margin:10px 0 0;padding-left:18px;color:var(--mut)}.eg li{margin-bottom:6px}
+.eg h3{font-size:22px}
+</style>
+<section class="band" id="edu"><div class="in eg">
+ <div><h3>Education</h3><ul>
+  <li><b style="color:var(--ink)">M.S., Computer Science</b> — Howard University</li>
+  <li><b style="color:var(--ink)">B.E., Mechanical Engineering</b> — M.I.T. Manipal, India</li>
+  <li>Master's coursework at Harvard (four courses)</li></ul></div>
+ <div><h3>Coursework and training</h3><p class="n" style="margin:4px 0 0">Coursework and self-study — not certifications.</p><ul>
+  <li>AWS data analytics; Snowflake architecture (advanced); Databricks data engineering</li>
+  <li>Kubernetes administration (Linux Foundation); Multus, Calico and Cilium networking (Isovalent labs)</li>
+  <li>Helm chart development (CNCF); Terraform Enterprise operations (HashiCorp); IBM Cloud data architecture</li></ul></div>
+</div></section>
+
+<style>
+#contact{background:linear-gradient(180deg,var(--bg),#0f3431)}
+.cwrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(24px,5vw,64px);align-items:center}
+@media(max-width:760px){.cwrap{grid-template-columns:minmax(0,1fr)}.ph{order:-1}}
+.soc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px;max-width:640px}
+@media(max-width:520px){.soc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.soc a{display:flex;flex-direction:column;gap:2px;padding:11px 14px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:rgba(19,48,47,.6);text-decoration:none;transition:border-color .2s,transform .2s}
+.soc a:hover{border-color:var(--mint);transform:translateY(-2px)}
+.soc b{color:var(--ink);font-weight:600;font-size:15px}.soc span{color:var(--mut);font-size:13px}
+.ph{margin:0;text-align:center}
+.callme{margin:12px 0 0;font-size:19px;font-weight:500;color:var(--mint)}
+.oct{width:clamp(200px,24vw,280px);aspect-ratio:1;padding:5px;background:linear-gradient(135deg,#2f80ed,#8b5cf6,#eb5757,#f2c94c,#2dd4bf,#27ae60);clip-path:polygon(29.3% 0,70.7% 0,100% 29.3%,100% 70.7%,70.7% 100%,29.3% 100%,0 70.7%,0 29.3%);margin:0 auto}
+.oct img{display:block;width:100%;height:100%;object-fit:cover;clip-path:inherit}
+.ph figcaption{font-size:13px;color:var(--mut);margin-top:10px}
+.ct{display:flex;flex-wrap:wrap;gap:18px 40px;align-items:center;justify-content:space-between}
+.mail{font-family:"Space Grotesk";font-size:clamp(24px,4vw,40px);color:var(--mint);text-decoration:none;word-break:break-all}
+.cb{background:var(--mint);color:#062420;border:0;border-radius:10px;padding:12px 18px;min-height:46px;font-weight:600;cursor:pointer}
+.links{display:flex;flex-wrap:wrap;gap:14px;margin-top:16px}
+footer{padding:22px max(5vw,16px);border-top:1px solid var(--line);color:var(--mut);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+</style>
+<section class="band" id="contact"><div class="in cwrap">
+ <div>
+ <div class="lab">Contact</div>
+ <h2>Let's talk architecture</h2>
+ <p class="callme">Most people call me Mars.</p>
+ <p class="lede">Open to architect roles and consulting engagements. Based in Irvine, California, and open to relocating anywhere in the US or Europe. I'm glad to walk through any design here live over video.</p>
+ <p class="clr" style="margin:-10px 0 10px">U.S. citizen · Previously held a U.S. government security clearance · Eligible for reinstatement with sponsorship</p>
+ <p class="clr" style="margin:0 0 24px">Hands-on architect · Live demo of any skill over Zoom screen share, on request</p>
+ <div class="ct"><a class="mail" href="mailto:rajmarsmarni@gmail.com">rajmarsmarni@gmail.com</a><button class="cb" id="cp" type="button">Copy email</button></div>
+ <div class="soc" aria-label="Profiles"><a href="https://www.linkedin.com/in/rajmarsmarni" target="_blank" rel="noopener noreferrer"><b>LinkedIn</b><span>@rajmarsmarni</span></a><a href="https://github.com/rajmarsmarni" target="_blank" rel="noopener noreferrer"><b>GitHub</b><span>@rajmarsmarni</span></a><a href="https://x.com/rajmarsmarni" target="_blank" rel="noopener noreferrer"><b>X</b><span>@rajmarsmarni</span></a><a href="https://huggingface.co/rajmarsmarni" target="_blank" rel="noopener noreferrer"><b>Hugging Face</b><span>@rajmarsmarni</span></a><a href="https://rajmarsmarni.substack.com" target="_blank" rel="noopener noreferrer"><b>Substack</b><span>@rajmarsmarni</span></a><a href="https://medium.com/@rajmarsmarni" target="_blank" rel="noopener noreferrer"><b>Medium</b><span>@rajmarsmarni</span></a></div>
+ <div class="links"><a href="https://k8ai.app" target="_blank" rel="noopener noreferrer">k8ai.app</a><a href="https://k8or.com" target="_blank" rel="noopener noreferrer">k8or.com</a><a href="https://polyclave.com" target="_blank" rel="noopener noreferrer">polyclave.com</a></div>
+ </div>
+ <figure class="ph"><div class="oct"><img src="raj-mars-marni.jpg" alt="Pen sketch portrait of Raj Mars Marni" width="440" height="440"></div></figure>
+</div></section>
+<footer><span>© 2026 Raj Mars Marni</span><span><a href="https://www.linkedin.com/in/rajmarsmarni" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://github.com/rajmarsmarni" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://x.com/rajmarsmarni" target="_blank" rel="noopener noreferrer">X</a> · <a href="https://huggingface.co/rajmarsmarni" target="_blank" rel="noopener noreferrer">Hugging Face</a> · <a href="https://rajmarsmarni.substack.com" target="_blank" rel="noopener noreferrer">Substack</a> · <a href="https://medium.com/@rajmarsmarni" target="_blank" rel="noopener noreferrer">Medium</a></span></footer>
+
+<style>
+.sm{position:fixed;inset:0;z-index:40;background:rgba(3,10,12,.7);backdrop-filter:blur(4px);display:none;align-items:flex-start;justify-content:center;padding:10vh 16px 16px}
+.sm.open{display:flex}
+.sbox{width:min(680px,100%);background:#0f2629;border:1px solid var(--line);border-radius:14px;box-shadow:0 30px 80px rgba(0,0,0,.5);overflow:hidden}
+.sbox input{width:100%;font-size:17px;background:transparent;border:0;border-bottom:1px solid var(--line);color:var(--ink);padding:16px 18px;outline:none}
+#sres{max-height:60vh;overflow:auto;padding:8px}
+#sres .gh{font-size:12px;color:var(--mut);padding:10px 10px 4px}
+#sres button{display:block;width:100%;text-align:left;background:transparent;border:0;border-radius:8px;padding:9px 10px;cursor:pointer;color:var(--ink)}
+#sres button small{display:block;color:var(--mut);font-size:13px}
+#sres button.hl,#sres button:hover{background:#17393b}
+#sres mark{background:transparent;color:var(--mint);font-weight:600}
+.sft{display:flex;gap:14px;font-size:12px;color:var(--mut);padding:8px 14px;border-top:1px solid var(--line)}
+</style>
+<div class="sm" id="sm" role="dialog" aria-modal="true" aria-label="Search the site"><div class="sbox"><input id="sq" type="search" placeholder="Search skills, roles, clouds, papers…" autocomplete="off" aria-label="Search"><div id="sres"></div><div class="sft"><span>↑↓ to move</span><span>Enter to open</span><span>Esc to close</span></div></div></div>
+
+<script>
+{
+const LENS=[
+ {id:'ai-infra',n:'AI infrastructure & HPC',r:'Principal AI / GPU Infrastructure Architect',s:'I design the full AI stack as one system — model parallelism, NCCL, RDMA fabric, storage, schedulers and GPU topology tuned together for training, fine-tuning, inference and RAG.',L:['k8s','train','sto','fab','sil','sec'],f:'fab'},
+ {id:'aws-ai',n:'AI / ML on AWS',r:'Senior Solutions Architect — Generative AI, Agentic AI & ML',s:'Working in cross-functional teams, I have helped deliver RAG assistants, fine-tuning pipelines, agents and production ML on Amazon Bedrock and SageMaker — and the on-premises GPU platforms that replicate them.',L:['ai','mlops','data','cloud','sec'],f:'ai'},
+ {id:'azure',n:'Azure & multi-cloud',r:'Azure Cloud Infrastructure & Multi-Cloud Solutions Architect',s:'Landing zones, hub-and-spoke networking, ExpressRoute, AKS and Entra ID on Azure — designed to sit alongside AWS, GCP and on-premises estates with one set of standards.',L:['cloud','sec','ops','k8s','app'],f:'cloud'},
+ {id:'kubernetes',n:'Kubernetes platform',r:'Kubernetes Platform Architect',s:'Hands-on with Kubernetes since 2015: multi-tenant EKS, AKS and GKE platforms, custom operators and CRDs, GitOps golden paths, and GPU-aware scheduling.',L:['k8s','ops','sec','cloud'],f:'k8s'},
+ {id:'devops',n:'DevOps & observability',r:'Multi-Cloud DevOps & Observability Architect',s:'Terraform-first automation, CI/CD across seven clouds, and telemetry that cuts time to resolution — from Prometheus and Grafana to GPU and fabric dashboards.',L:['ops','k8s','cloud','sec'],f:'ops'},
+ {id:'data',n:'Data & databases',r:'Data Architect & Cloud Data Platform Engineer',s:'End-to-end data platforms across five database generations: modeling, ETL/ELT, streaming, lakehouses and governance at billions of records per day.',L:['data','mlops','app','cloud'],f:'data'},
+ {id:'full-stack',n:'Full-stack / CTO',r:'Full-Stack Cloud Architect & CTO',s:'Founder and CTO of a 120-person SaaS company, then two decades owning complete solutions — network to user experience — for enterprise and government.',L:['app','data','cloud','k8s','ai'],f:'app'},
+ {id:'aviation',n:'Aviation cloud & edge',r:'Cloud & Edge Architect — Aviation Platforms',s:'Aircraft-to-cloud systems for Panasonic Avionics and global airlines: in-flight entertainment, meal ordering and Wi-Fi, built to keep working on intermittent links.',L:['app','cloud','data','sec','ops'],f:'app'}
+];
+const F='f';
+const LY=[
+ {id:'ai',n:'AI applications & agents',t:'GenAI, RAG, agents',d:'Generative and agentic AI on managed services and open frameworks — grounded in enterprise content and governed.',
+  g:[['Generative AI on AWS',['Amazon Bedrock','Bedrock Knowledge Bases','Bedrock Agents','Bedrock Guardrails','Amazon Q','Amazon Kendra']],['Patterns',['Retrieval-augmented generation (RAG)','Embeddings & chunking strategy','Prompt engineering','Fine-tuning & PEFT / LoRA','Multi-step & multi-agent orchestration','Model Context Protocol (MCP)']],['Frameworks & retrieval',['LangChain','LlamaIndex','OpenSearch vector search','Pinecone','DataStax Astra vector']]],
+  e:[['Consultancy','RAG assistants, fine-tuning pipelines and agents on Bedrock, with Guardrails and private FM access'],['Polyclave','Multi-model AI research platform'],['k8ai.app','Workload guidance for training, inference, RAG and agentic AI']]},
+ {id:'app',n:'Applications & backend',t:'APIs, services, edge',d:'Backend services and APIs built for scale, failure and intermittent connectivity.',
+  g:[['Languages',['Python','Go','Node.js / JavaScript','PHP','SQL','Bash','TypeScript',['Rust',F]]],['Architecture',['Microservices & domain-driven design','REST, GraphQL, gRPC','Event-driven & async messaging','Serverless (Lambda, API Gateway, SQS)','Multi-tenant SaaS','OAuth2 / JWT / mTLS']],['Cloud-to-edge',['Aircraft-to-cloud integration','Local buffering, retry & backoff','Idempotency & eventual consistency','MQTT pub/sub concepts']]],
+  e:[['Panasonic Avionics','In-flight entertainment, meal ordering and Wi-Fi services for global airlines'],['Clarixxon','SaaS tax platform with real-time collaboration'],['Sambar','REST APIs and React dashboards with WebSocket updates']]},
+ {id:'mlops',n:'ML lifecycle & MLOps',t:'SageMaker, pipelines',d:'Taking models from experiment to governed production.',
+  g:[['Amazon SageMaker',['Data preparation','Training & tuning jobs','Model registry','Real-time & batch endpoints','SageMaker Pipelines & Projects','Model Monitor']],['Delivery & governance',['CI/CD for model pipelines','MLflow','VPC endpoints (PrivateLink)','KMS encryption, SCPs, CloudTrail','Token & latency observability (CloudWatch, X-Ray)']]],
+  e:[['Consultancy','Enterprise SageMaker environments with compliance checks built into pipelines'],['DataStax','Spark Streaming pipelines for real-time ML feature preparation']]},
+ {id:'data',n:'Data & databases',t:'SQL to vectors',d:'Multi-model data platforms: relational, NoSQL, time-series, warehouse and vector.',
+  g:[['Databases',['PostgreSQL','MySQL','IBM DB2','Cassandra / DSE','MongoDB','DynamoDB','TimescaleDB','InfluxDB','Redis / ElastiCache']],['Warehouse & lakehouse',['Amazon Redshift','Snowflake','BigQuery','Databricks','Delta Lake']],['Pipelines & governance',['Kafka','Kinesis','Spark & Spark Streaming','Airflow','AWS Glue','EMR','dbt','Apache NiFi','Apache Atlas','Glue Data Catalog / Lake Formation',['Flink',F],['Collibra',F]]]],
+  e:[['Consultancy','Lakehouse with 40+ pipelines and 100+ TB; 5B+ records/day'],['DataStax','Cassandra data lake ingesting 10+ TB/day from 50M IoT sensors'],['IBM','Snowflake and Redshift analytics backends for Fortune 100 clients']]},
+ {id:'k8s',n:'Kubernetes & platform',t:'EKS, AKS, GKE, k8or',d:'Multi-tenant Kubernetes platforms, from golden paths to GPU scheduling.',
+  g:[['Clusters',['Amazon EKS','Azure AKS','Google GKE','Oracle OKE','Rancher / RKE2','k8or distribution']],['Platform engineering',['Custom operators & CRDs','Helm & Kustomize','ArgoCD / GitOps','Karpenter & Cluster Autoscaler','Calico, Cilium, Multus','Istio service mesh','Harbor registry']],['AI on Kubernetes',['NVIDIA GPU Operator','Volcano & Kueue gang scheduling','MIG, MPS, time-slicing, HAMi','Dynamic Resource Allocation (DRA)','Multi-tenant GPU quotas & cohorts']]],
+  e:[['HPE','Bare-metal GPU RKE2 cluster managed from Rancher, with Harbor'],['Consultancy','15+ production EKS clusters; Karpenter cut cost 45%'],['Acquia','20,000+ sites migrated to Kubernetes with custom operators'],['k8or','12+ operators; CRDs across 7+ providers']]},
+ {id:'train',n:'Distributed training',t:'NCCL, parallelism',d:'Mapping model parallelism onto real topology — and finding out why GPUs sit idle.',
+  g:[['Collective communication',['NCCL All-Reduce / All-Gather / Reduce-Scatter','AWS-OFI-NCCL','libfabric provider model','TensorFlow gRPC vs RDMA transport']],['Parallelism',['PyTorch DDP / FSDP','DP, TP, PP, CP, EP mapped to topology','Pre-training, PEFT, inference, RAG fit',['JAX / XLA',F]]],['Scheduling',['Slurm for bare-metal HPC','Kubernetes + Volcano / Kueue','Admission control against partial allocation']]],
+  e:[['Consultancy','Diagnosed GPU idle time during NCCL All-Reduce'],['Papers','NCCL / AWS-OFI-NCCL / libfabric; TensorFlow RDMA (up to 4.1× throughput)']]},
+ {id:'cloud',n:'Cloud infrastructure',t:'Networks, landing zones',d:'Secure, highly available foundations across eight platforms and hybrid estates.',
+  g:[['Foundations',['Landing zones & subscription design','Hub-and-spoke VNets / VPCs','Private endpoints & private DNS','IaaS vs PaaS trade-offs','High availability & DR (sub-4-hour RPO/RTO)']],['Connectivity',['ExpressRoute','AWS Direct Connect','VPN Gateway','Application Gateway & Front Door','ALB / NLB, Route 53, CloudFront']],['Platforms',['AWS & GovCloud','Microsoft Azure','Google Cloud','IBM Cloud','Oracle Cloud','DigitalOcean',['Alibaba Cloud',F],['HPE GreenLake',F]]]],
+  e:[['Smartronix','AWS GovCloud for the State of Texas (28M+ citizens)'],['Consultancy','Azure-centric multi-cloud designs; ~35% lower cloud spend'],['IBM','Hybrid cloud for $10M+ adoption programs']]},
+ {id:'sto',n:'Storage for AI',t:'Lustre, WekaFS, NVMe',d:'Keeping GPUs fed: tiered storage and checkpoints that make spot capacity usable.',
+  g:[['Parallel & object',['Lustre','WekaFS','GPFS','Amazon S3','Rook / Ceph','Portworx']],['Data path',['NVMe caching tiers','GPUDirect Storage','CSI dynamic provisioning','Checkpoints for spot / preemptible GPUs']]],
+  e:[['Consultancy','Lustre / WekaFS + NVMe tiers to stop training I/O starvation'],['AI factory','S3 → parallel FS → NVMe → GPU; never stream from object storage']]},
+ {id:'fab',n:'AI fabric & HPC networking',t:'InfiniBand, RoCE, Slingshot',d:'My core strength: lossless, low-tail-latency fabrics for collectives at scale.',
+  g:[['Fabrics',['InfiniBand','RoCE v2','HPE Slingshot 200 Gb/s','Non-blocking Clos / leaf-spine']],['RDMA',['Kernel bypass & zero-copy','RDMA verbs','GPUDirect RDMA','NIC↔GPU PCIe / NUMA affinity','Multus + SR-IOV / host-device for pods']],['Congestion control',['PFC','ECN','DCQCN','Elephant-flow & tail-latency tuning']]],
+  e:[['HPE','Slingshot fabric design; ECN/DCQCN/PFC tuning ended PFC pause cascades'],['Papers','RDMA fundamentals; libfabric + Multus CNI; AI data center networking']]},
+ {id:'sil',n:'Silicon & hardware',t:'H100, NVLink, BMC',d:'Where performance is won or lost: GPU topology, memory bandwidth and out-of-band control.',
+  g:[['Accelerators',['NVIDIA H100 / HGX / DGX','NVLink / NVSwitch vs PCIe Gen5','HBM3 bandwidth constraints','MIG partitioning',['Google TPU / XLA',F],['AWS Trainium / Inferentia',F]]],['Out-of-band management',['Redfish','IPMI (RMCP+)','OpenBMC','MCTP & PLDM firmware updates','BMC thermal & power telemetry']]],
+  e:[['Consultancy','H100-class platforms: NVLink routing, PCIe Gen5 lane allocation'],['HPE','Correlated BMC telemetry with GPU throttling during training']]},
+ {id:'sec',n:'Security & compliance',t:'Cross-cutting',d:'Security designed in at every layer — from IAM to encrypted GPU memory.',
+  g:[['Identity & access',['AWS IAM','Microsoft Entra ID','RBAC & least privilege','SAML, OAuth2, MFA','Zero Trust']],['Data & platform',['KMS & Azure Key Vault','HashiCorp Vault','OPA / Gatekeeper','Pod Security Standards','Falco',['Aqua Security',F],['Prisma Cloud',F]]],['Confidential computing',['AMD SEV-SNP','Intel TDX','NVIDIA H100 CC mode','Hardware root-of-trust attestation']],['Frameworks',['NIST','FedRAMP','FIPS','HIPAA','SOC 2']]],
+  e:[['Smartronix','FedRAMP-aligned GovCloud; HIPAA healthcare workloads'],['IBM','NIST/FedRAMP-aligned controls for financial services'],['Consultancy','Confidential computing for model weights']]},
+ {id:'ops',n:'Automation & observability',t:'Cross-cutting',d:'Everything as code, and telemetry that finds root causes fast.',
+  g:[['Infrastructure as code',['Terraform / OpenTofu','Terragrunt','AWS CloudFormation','AWS CDK','ARM / Bicep','Pulumi','Ansible','Chef']],['CI/CD',['GitHub Actions & self-hosted runners','Jenkins','GitLab CI/CD','Azure DevOps','ArgoCD']],['Observability',['Prometheus & Grafana','OpenTelemetry','Jaeger','ELK / EFK','CloudWatch','Azure Monitor & App Insights','Datadog','DCGM GPU metrics',['New Relic',F]]]],
+  e:[['HPE','Ansible + GitHub Actions: PR dry-runs, wipe-and-rebuild, day-2 ops'],['Consultancy','GPU dashboards correlating SM use, NCCL time, RDMA retransmits, PFC pauses'],['IBM','NRQL dashboards and alerting for IBM Cloud Pak']]}
+];
+const ORDER=['ai','app','mlops','data','k8s','train','cloud','sto','fab','sil'];
+const CL=[
+ {n:'AWS',t:'incl. GovCloud',d:'My deepest platform: GovCloud for government, then Bedrock and SageMaker for AI.',s:['EC2','VPC','EKS','ECS','Lambda','API Gateway','SQS','S3','RDS / Aurora','DynamoDB','Redshift','Glue','EMR','Athena','Kinesis','Bedrock','SageMaker','Amazon Q','Kendra','OpenSearch','IAM','KMS','Cognito','CloudFront','Route 53','Direct Connect','CloudFormation','CloudWatch','X-Ray',['Trainium / Inferentia',F]]},
+ {n:'Microsoft Azure',t:'IaaS & PaaS',d:'Enterprise landing zones, hybrid connectivity and AKS.',s:['Virtual Machines & VMSS','VNet & NSG','Load Balancer','Application Gateway','Front Door','ExpressRoute','VPN Gateway','Bastion','AKS','App Service','Functions','Azure SQL','Cosmos DB','Storage','Key Vault','Entra ID','Defender for Cloud','Monitor','Log Analytics','Application Insights','Azure DevOps','ARM / Bicep','Synapse']},
+ {n:'Google Cloud',t:'GKE & data',d:'GKE for multi-cloud platforms such as Sambar, plus data services.',s:['Compute Engine','VPC','GKE','Cloud Load Balancing','Cloud Storage','Cloud SQL','Firestore','Cloud Functions','Pub/Sub','Dataflow','BigQuery','Cloud Build','IAM',['TPU / XLA',F]]},
+ {n:'IBM Cloud',t:'Hybrid',d:'Hybrid architectures for Fortune 100 financial services.',s:['Virtual Servers','VPC','Kubernetes Service','Cloud Object Storage','Cloud Pak for Data','Cloudant','Toolchain','IAM']},
+ {n:'Oracle Cloud',t:'OCI',d:'Compute, networking and Kubernetes on OCI.',s:['Compute','Networking','Storage','OKE','Autonomous Database','Resource Manager','IAM']},
+ {n:'DigitalOcean',t:'Lean platforms',d:'Fast, cost-efficient hosting for my own platforms and sites.',s:['Droplets','Kubernetes','Load Balancers','Managed Databases','Spaces','App Platform']},
+ {n:'HPE & on-premises',t:'Bare metal',d:'Private GPU platforms that replicate managed AI services in-house.',s:['Bare-metal GPU Kubernetes','Rancher / RKE2','Harbor','HPE Slingshot','NVIDIA GPU Operator',['HPE GreenLake',F]]},
+ {n:'Alibaba Cloud',t:'Familiarity',d:'Architecture familiarity from the Acquia platform era.',s:[['ECS',F],['VPC',F],['Kubernetes Service',F],['Function Compute',F],['Resource Orchestration',F]]}
+];
+const GENS=[['1','Relational','DB2, MySQL, PostgreSQL — normalized schemas and financial warehouses such as NASDAQ equities ingestion.'],['2','NoSQL','Cassandra / DSE and MongoDB — partitioning, replication and consistency tuning at DataStax.'],['3','Cloud-native','DynamoDB, Redshift and RDS — serverless access patterns and large-scale analytics.'],['4','Time-series','TimescaleDB and InfluxDB — trading data, market dashboards and anomaly detection.'],['5','AI-native','Vector databases and embeddings — Pinecone, Astra and OpenSearch behind semantic search and RAG.']];
+const DX=[['Modeling','Star and snowflake schemas, dimensional modeling, normalization trade-offs, ERD tooling.'],['Pipelines','Glue, Airflow, PySpark, EMR and dbt; Kafka and Kinesis streaming; 4 h → 40 min with parallel EMR.'],['Governance','Apache Atlas lineage on the Glue Data Catalog; encryption, masking and NIST/FedRAMP-aligned policies.']];
+const JOBS=[
+ {t:'Principal Cloud, Kubernetes & AI/GPU Infrastructure Architect',o:'Samurai Technology Corp — independent consultancy',dt:'Aug 2020 – Aug 2021 · Sep 2023 – Present',c:'Clients include HPE, Honda, Panasonic Avionics and Wipro',sp:[[2020.6,2021.6],[2023.7,2026.95]],p:[
+  ['HPE — on-premises AI inference platform',['ai-infra','kubernetes','devops'],['Built the platform layer: bare-metal GPU Kubernetes (RKE2) managed from Rancher, with a separate Harbor registry cluster.','Installed the NVIDIA GPU Operator (driver, toolkit, device plugin, DCGM), Volcano gang scheduling, HAMi GPU sharing and quotas, and cert-manager.','Turned manual build scripts into Ansible playbooks and GitHub Actions on self-hosted runners: PR dry-runs, wipe-and-rebuild, Rancher upgrades and day-2 node adds.']],
+  ['HPE — Slingshot 200 Gb/s AI/HPC fabric',['ai-infra'],['Designed converged HPC/Ethernet fabrics carrying All-Reduce and All-Gather alongside IP traffic without oversubscription.','Tuned ECN, DCQCN and PFC to eliminate PFC pause cascades during elephant flows.','Authored the primary architecture document for Slingshot development infrastructure: container runtime, Kubernetes layer and fabric interaction.','Out-of-band management with Redfish, IPMI, OpenBMC, MCTP and PLDM; correlated BMC thermal and power telemetry with GPU throttling.']],
+  ['GPU cluster design & distributed training',['ai-infra','kubernetes'],['Designed H100-class training platforms: topology-aware placement, NVLink collective routing and PCIe Gen5 lane allocation.','Diagnosed GPU idle time during NCCL All-Reduce: congestion hotspots, PCIe contention, libfabric misconfiguration and virtual NIC failures in Kubernetes.','Built multi-tenant GPU platforms: Calico plus Multus SR-IOV RDMA networks, RBAC, GPU quotas, Kueue cohorts and OPA/Gatekeeper.','Implemented confidential computing with AMD SEV-SNP, Intel TDX and H100 CC mode, with attestation before loading model weights.']],
+  ['Generative AI & ML on AWS',['aws-ai'],['Delivered, with cross-functional teams, RAG assistants over enterprise documents using Bedrock Knowledge Bases, Kendra and OpenSearch vector search.','Built agents that plan multi-step tasks and call enterprise APIs, using Bedrock Agents and custom orchestration.','Built SageMaker Projects and Pipelines with compliance checks, PrivateLink endpoints, KMS encryption, SCPs and CloudTrail auditability.','Applied Bedrock Guardrails for content filtering and PII masking; private model access through API Gateway and Lambda authorizers.']],
+  ['Panasonic Avionics — airline cloud & edge',['aviation','full-stack'],['Designed cloud, backend and passenger-experience solutions for Lufthansa, Air China, Air India, Korean Air and other airlines.','Built services for in-flight entertainment, digital meal ordering and in-flight Wi-Fi connectivity.','Designed aircraft-to-cloud flows for intermittent links: local buffering, retry and backoff, idempotency and eventual consistency.','Backend services in Go, Node.js and Python on Lambda, API Gateway, SQS, DynamoDB, Aurora PostgreSQL and Cognito.']],
+  ['Azure & multi-cloud architecture',['azure','devops','full-stack'],['Designed Azure-centric multi-cloud architectures: hub-and-spoke VNets, ExpressRoute and VPN, Application Gateway, AKS, Entra ID and Key Vault.','Terraform and ARM/Bicep cut deployments from weeks to hours; DR designs under four-hour RPO/RTO; about 35% lower cloud spend.']],
+  ['Kubernetes platforms',['kubernetes','devops'],['Run 15+ production EKS clusters: upgrades, node groups, Karpenter autoscaling (45% lower cost) and golden paths (80% faster deployments).']],
+  ['Data platforms',['data'],['Designed an AWS lakehouse with 40+ pipelines and 100+ TB; Glue, Airflow and PySpark pipelines at 5B+ records a day.','Cut pipeline runtime from 4 hours to 40 minutes with parallel EMR; Apache Atlas lineage on the Glue Data Catalog.']]
+ ]},
+ {t:'Customer Success Manager — Cloud Architecture',o:'IBM Corporation',dt:'Aug 2021 – Aug 2023',c:'American Express, Nationwide, PayPal, Chubb',sp:[[2021.6,2023.65]],p:[
+  ['Kubernetes adoption',['kubernetes','devops'],['Led Kubernetes adoption for Fortune 100 financial clients: 500+ applications migrated at a 99.9% success rate.']],
+  ['Hybrid & multi-cloud',['azure','full-stack','devops'],['Architected hybrid and multi-cloud solutions for $10M+ cloud-adoption programs, with 99.9% uptime across implementations.','Reduced client infrastructure costs by about 30% on average.','Set NIST/FedRAMP-aligned RBAC, encryption and data-masking policies; built NRQL dashboards and alerting for IBM Cloud Pak.']],
+  ['Data platforms',['data','aws-ai'],['Built hybrid IBM Cloud–AWS data platforms on Snowflake and Redshift, with Kafka ingestion from Oracle, DB2 and Salesforce.','Cut ETL latency from 45 to 5 minutes; 300% faster queries through Snowflake clustering; 35% lower TCO by tiering Redshift to S3 Glacier.']]
+ ]},
+ {t:'Container Platform Architect — Project Polaris',o:'Acquia',dt:'Feb 2019 – Aug 2020',c:'End client: Warner Music Group',sp:[[2019.1,2020.6]],p:[
+  ['Legacy to Kubernetes',['kubernetes','full-stack','devops'],['Migrated 20,000+ Drupal sites from legacy hosting to Kubernetes with zero data loss.','Cut resource use 60% with scheduling and HPA/VPA autoscaling; provisioning from days to minutes; uptime from 99.5% to 99.9%.']],
+  ['Platform engineering',['kubernetes','devops'],['Custom operators and CRDs for application lifecycle; multi-tenant isolation with Pod Security Standards, network policies and admission control.','Prometheus and Grafana observability and GitOps delivery across production workloads.']]
+ ]},
+ {t:'Solutions Architect — Big Data & Distributed Systems',o:'DataStax',dt:'Sep 2016 – Nov 2018',c:'Bank of America, Capital One, Comcast, Discover, TD Bank, SWIFT',sp:[[2016.7,2018.9]],p:[
+  ['Distributed data',['data','full-stack'],['Designed a Cassandra data lake ingesting 10+ TB a day from 50M IoT sensors.','Built Spark Streaming pipelines for real-time alerting and ML feature preparation; 250% higher ingestion throughput from partition and compaction tuning.','Globally distributed designs for 99.99% availability and sub-100 ms latency.']],
+  ['Stateful Kubernetes',['kubernetes'],['StatefulSet patterns, operators and Helm charts for Cassandra clusters.']]
+ ]},
+ {t:'Senior AWS Solutions Architect',o:'Smartronix',dt:'Nov 2014 – Aug 2016',c:'Government and enterprise',sp:[[2014.85,2016.65]],p:[
+  ['Government cloud',['aws-ai','azure','devops','full-stack'],['Architected AWS GovCloud for the State of Texas (28M+ citizens): FedRAMP-aligned, encrypted at rest and in transit, multi-AZ with sub-4-hour RPO/RTO.','HIPAA-compliant healthcare infrastructure and multi-AZ financial-services disaster recovery.','Infrastructure as code and hybrid connectivity for government and enterprise clients.']]
+ ]},
+ {t:'Independent Consultant — Enterprise & Early Cloud',o:'Self-employed',dt:'May 2004 – Aug 2014',c:'Banking, healthcare and e-commerce clients',sp:[[2004.35,2014.65]],p:[
+  ['Consulting & R&D',['full-stack','data'],['Infrastructure and application consulting: banking, healthcare (HL7 FHIR) and e-commerce modernization.','Built the foundation of the Sambar Financial Intelligence Platform on early AWS services.','Enterprise applications in PHP and JavaScript; relational databases plus R for market-data analytics.']]
+ ]},
+ {t:'Founder / CTO',o:'Clarixxon Technologies',dt:'Jul 1998 – Mar 2004',c:'SaaS tax platform',sp:[[1998.5,2004.2]],p:[
+  ['Company leadership',['full-stack'],['Led a 120-person organization — 60 engineers and 60 domain experts — building a SaaS tax platform with 24/7 availability.','Multi-data-center architecture at 99.9% availability, with real-time collaboration features.']]
+ ]}
+];
+const FS=[
+ {id:'gpu',n:'Compute',z:['gpu'],b:['8× H100 per node (HGX or DGX); NVLink/NVSwitch carries intra-node collectives so the NIC is saved for inter-node All-Reduce.','PCIe Gen5 lanes dedicated to NIC and NVMe; topology-aware placement avoids lane contention.','TPU and Trainium/Inferentia considered where framework fit and economics beat GPUs.']},
+ {id:'fab',n:'Fabric',z:['fab'],b:['InfiniBand, RoCE v2 or Slingshot at 200–400 Gb/s per node on a non-blocking Clos.','RDMA kernel bypass with NIC↔GPU affinity managed — misaligned NUMA domains can cost 40%+ of collective bandwidth.','Lossless RoCE: PFC against drops, ECN + DCQCN for early congestion signals.'],q:'Distributed training is network-bound: the slowest node sets collective completion time.'},
+ {id:'com',n:'Communication',z:['fab','gpu'],b:['NCCL All-Reduce / All-Gather / Reduce-Scatter — NVLink inside the node, RDMA between nodes.','libfabric as the provider layer, AWS-OFI-NCCL bridging NCCL to it.','Fixes for TCP fallback and for virtual NICs breaking RDMA: Multus + host-device plugin with explicit NUMA affinity.']},
+ {id:'sto',n:'Storage',z:['sto','gpu'],b:['S3 → Lustre / WekaFS → local NVMe cache → GPU (via CPU or GPUDirect Storage). Never stream straight from object storage.','Incremental checkpoints make spot / preemptible GPUs usable — 40–60% lower compute cost on long runs.']},
+ {id:'orc',n:'Scheduling',z:['orc','gpu'],b:['Slurm for bare-metal HPC; Kubernetes + Volcano / Kueue for cloud-native AI.','All pods start together — partial allocation wastes GPU time. HPA does not fit training: mid-epoch scaling breaks gradient sync.']},
+ {id:'obs',n:'Telemetry',z:['gpu','fab','sto','orc'],b:['GPU: SM utilization, HBM3 bandwidth, thermal throttling, NCCL collective time.','Network: RDMA retransmits, PFC pause frequency, congestion hotspots, NIC queue depth.','Correlating GPU idle time with NCCL and network counters separates network, compute and storage root causes.']},
+ {id:'cost',n:'Cost',z:['orc','sto'],b:['Spot / preemptible GPUs with checkpoint recovery.','Job-level quotas at the scheduler prevent $100k+ overruns from misconfigured parallelism.','Capacity planned against model size, parallelism and fabric saturation.']},
+ {id:'sec',n:'Security',z:['gpu','sto'],b:['AMD SEV-SNP and Intel TDX confidential VMs; NVIDIA H100 CC mode protects weights in use.','Root-of-trust attestation before loading proprietary weights; encrypted checkpoints; tenant network isolation.','Designed for HIPAA, FedRAMP and financial workloads.']}
+];
+const PR=[
+ ['k8or','Custom Kubernetes distribution and lean node OS: CRDs across 7+ cloud providers and 12+ operators. 95% faster cluster setup, 80% less operations overhead.','https://k8or.com','k8or.com'],
+ ['Sambar','Multi-cloud analytics-as-a-service on EKS, AKS and GKE: millions of transactions a day, 150+ pipelines, 99.99% uptime. TimescaleDB, Kafka, Spark and dbt with Atlas lineage.','',''],
+ ['k8ai.app','Public knowledge base for AI infrastructure: a nine-layer AI stack model, workload guidance, cloud vs on-premises for AWS, Azure and GCP, and a review checklist.','https://k8ai.app','k8ai.app'],
+ ['Polyclave','Multi-model AI research platform built on k8or and my K8AI stack.','https://polyclave.com','polyclave.com']
+];
+const PP=[['RDMA fundamentals','Kernel bypass, InfiniBand / RoCE v2 / iWARP, verbs semantics and zero-copy for AI training.'],['NCCL / AWS-OFI-NCCL / libfabric','Mapping collectives onto RDMA transports; provider-layer bottlenecks and TCP fallback.'],['libfabric + Multus CNI in Kubernetes','Root cause of RDMA failures behind virtual NICs; host-device workarounds; multi-NIC pods.'],['Slingshot development infrastructure','Container runtime, Kubernetes layer and RDMA integration on HPE Slingshot.'],['TensorFlow RDMA vs gRPC transport','Benchmarks showing up to 4.1× throughput and 3× training speedup over gRPC.'],['AI data center networking','ECN, DCQCN and PFC; Clos design; an 8 to 256+ GPU two-layer fabric reference.']];
+const CLI=[
+ ['U.S. companies',['Fannie Mae / Freddie Mac (CSS)','Bank of America','Capital One','American Express','PayPal','Nationwide','Chubb','IBM','HPE','Boeing','Booz Allen Hamilton','CACI','SAIC','United Airlines','American Honda Finance','Panasonic Avionics','T-Mobile','AT&T','Cisco','Ford','GE','FedEx','Adobe','Home Depot','Expedia','3M Healthcare','Gilbarco / Verifone','Warner Music Group','RE/MAX']],
+ ['International companies',['Lufthansa','Air China','Air India','Korean Air','IAG (International Airlines Group)','Infosys','HCLTech','Wipro']],
+ ['Government',['NASA','U.S. Department of Defense','U.S. Department of Veterans Affairs','Consumer Financial Protection Bureau','State of Texas']]
+];
+
+const $=s=>document.querySelector(s);
+const byId=Object.fromEntries(LY.map(l=>[l.id,l]));
+const chip=x=>{const f=Array.isArray(x);const n=f?x[0]:x;return `<span class="chip${f?' f':''}" title="${f?'Architecture familiarity':'Hands-on'}"><i>${f?'○':'●'}</i>${n}</span>`};
+let lens=LENS[0],layer='fab';
+
+$('#lens').innerHTML=LENS.map(l=>`<button type="button" id="ln-${l.id}" data-id="${l.id}" aria-pressed="false">${l.n}</button>`).join('');
+$('#sl').innerHTML=ORDER.map(id=>`<button type="button" data-l="${id}"><span>${byId[id].n}</span><small>${byId[id].t}</small></button>`).join('');
+$('#tabs').innerHTML=[...ORDER,'sec','ops'].map(id=>`<button type="button" role="tab" id="tb-${id}" data-l="${id}" aria-selected="false">${byId[id].n}</button>`).join('');
+
+function showLayer(id){
+ layer=id;const l=byId[id];
+ $('#pnl').innerHTML=`<div><h3>${l.n}</h3><p class="ds">${l.d}</p>${l.g.map(([t,it])=>`<div class="grp"><p>${t}</p><div class="cl">${it.map(chip).join('')}</div></div>`).join('')}</div><div class="ev"><p class="lbl">Where I used it</p><ul>${l.e.map(([a,b])=>`<li><b>${a}</b> — ${b}</li>`).join('')}</ul></div>`;
+ document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.l===id));
+ document.querySelectorAll('#sl button,.pil').forEach(b=>b.classList.toggle('sel',b.dataset.l===id));
+}
+function setLens(id,push){
+ lens=LENS.find(l=>l.id===id)||LENS[0];
+ document.querySelectorAll('#lens button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===lens.id));
+ $('#lrole').textContent=lens.r;$('#lsum').textContent=lens.s;
+ document.querySelectorAll('#sl button,.pil,#tabs button').forEach(b=>b.classList.toggle('on',lens.L.includes(b.dataset.l)));
+ $('#xl').textContent=`Showing the ${lens.n} view: matching work is listed first in each role, and the rest is one click away.`;
+ renderJobs();showLayer(lens.f);tty(lens);markDots();
+ if(push){try{history.replaceState(null,'','#'+lens.id)}catch(e){location.hash=lens.id}}
+}
+function renderJobs(){
+ const X=y=>((y-1998)/(2027-1998)*100).toFixed(2);
+ $('#jobs').innerHTML=JOBS.map(j=>{
+  const hit=j.p.filter(p=>p[1].includes(lens.id)),rest=j.p.filter(p=>!p[1].includes(lens.id));
+  const sec=ps=>ps.map(([h,,b])=>`<div class="prj"><h4>${h}</h4><ul>${b.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+  return `<div class="job${hit.length?' hit':''}"><div class="jh"><div class="dt">${j.dt}</div><div class="trk">${j.sp.map(([a,b])=>`<span style="left:${X(a)}%;width:${X(b)-X(a)}%"></span>`).join('')}</div></div><h3>${j.t}</h3><div class="org">${j.o}</div><div class="cli">${j.c}</div>${hit.length?sec(hit):''}${rest.length?(hit.length?`<details class="more"><summary>Other work in this role (${rest.length})</summary>${sec(rest)}</details>`:sec(rest)):''}</div>`}).join('');
+}
+$('#lens').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setLens(b.dataset.id,true)});
+const pick=e=>{const b=e.target.closest('[data-l]');if(!b)return;showLayer(b.dataset.l);if(!e.currentTarget.closest('#stack'))document.getElementById('stack').scrollIntoView()};
+$('#sl').addEventListener('click',pick);$('#pil-l').addEventListener('click',pick);$('#pil-r').addEventListener('click',pick);$('#tabs').addEventListener('click',pick);
+
+const ALL=LY.flatMap(l=>l.g.flatMap(([,it])=>it.map(x=>({x,l:l.id}))));
+$('#q').addEventListener('input',e=>{
+ const v=e.target.value.trim().toLowerCase(),r=$('#qr');
+ if(v.length<2){r.className='';r.innerHTML='';return}
+ const m=ALL.filter(o=>(Array.isArray(o.x)?o.x[0]:o.x).toLowerCase().includes(v));
+ r.className='show';
+ r.innerHTML=m.length?`<p class="lbl">${m.length} match${m.length>1?'es':''} — select one to open its layer</p><div class="cl">${m.slice(0,40).map(o=>`<button type="button" data-l="${o.l}" style="all:unset;cursor:pointer">${chip(o.x)}<span class="n"> ${byId[o.l].n}</span></button>`).join(' ')}</div>`:`<p class="n">No skill matches “${v.replace(/[&<>"']/g,'')}”.</p>`;
+});
+$('#qr').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(b)showLayer(b.dataset.l)});
+
+// clouds
+$('#cls').innerHTML=CL.map((c,i)=>`<button type="button" role="tab" id="cl-${i}" data-i="${i}" aria-selected="false"><span>${c.n}</span><small>${c.t}</small></button>`).join('');
+function showCloud(i){const c=CL[i];const h=c.s.filter(x=>!Array.isArray(x)).length;
+ $('#cd').innerHTML=`<h3>${c.n}</h3><p>${c.d}</p><div class="cl">${c.s.map(chip).join('')}</div><p class="n" style="margin-top:18px">${h} hands-on services · ${c.s.length-h} familiarity</p>`;
+ document.querySelectorAll('#cls button').forEach(b=>b.setAttribute('aria-selected',b.dataset.i==i));}
+$('#cls').addEventListener('click',e=>{const b=e.target.closest('button');if(b)showCloud(+b.dataset.i)});
+showCloud(0);
+
+// data
+$('#gens').innerHTML=GENS.map(([n,t,d],i)=>`<div class="gen" style="min-height:${150+i*22}px"><b>Gen ${n}</b><h3>${t}</h3><p>${d}</p></div>`).join('');
+$('#dx').innerHTML=DX.map(([t,d])=>`<div><h3>${t}</h3><p class="n" style="font-size:15px;margin:0">${d}</p></div>`).join('');
+
+// factory svg
+{const ns='http://www.w3.org/2000/svg';let L='',S='',F2='',N='';
+ const sx=i=>130+i*180,lx=i=>40+i*95;
+ for(let i=0;i<4;i++)S+=`<rect x="${sx(i)-55}" y="34" width="110" height="34" rx="7" fill="url(#sw)" stroke="#3d8c80"/><text x="${sx(i)}" y="56" text-anchor="middle" style="fill:#e9f4f1">Spine ${i+1}</text>`;
+ for(let i=0;i<8;i++){F2+=`<rect x="${lx(i)}" y="128" width="80" height="28" rx="6" fill="url(#sw)" stroke="#3d8c80"/><text x="${lx(i)+40}" y="147" text-anchor="middle" style="fill:#e9f4f1">Leaf ${i+1}</text>`;
+  for(let k=0;k<4;k++)L+=`<line x1="${sx(k)}" y1="68" x2="${lx(i)+40}" y2="128" stroke="#2f8f7a" stroke-width="1.2" opacity=".7"/>`;
+  L+=`<line x1="${lx(i)+40}" y1="156" x2="${lx(i)+40}" y2="192" stroke="#7ef0cf" stroke-width="2"/>`;
+  let g='';for(let r=0;r<4;r++)for(let c=0;c<8;c++)g+=`<rect x="${lx(i)+6+c*8.6}" y="${200+r*22}" width="7" height="16" rx="1.5" fill="url(#gp)"/>`;
+  N+=`<rect x="${lx(i)}" y="192" width="80" height="94" rx="8" fill="#123532" stroke="#2f8f7a"/>${g}`;
+  L+=`<line x1="${lx(i)+40}" y1="286" x2="${lx(i)+40}" y2="330" stroke="#ff7a59" stroke-width="1.4" stroke-dasharray="4 3"/>`;}
+ $('#links').innerHTML=L;$('#sp').innerHTML=S;$('#lf').innerHTML=F2;$('#nd').innerHTML=N+`<text x="780" y="304" text-anchor="end">8 pods · 32 nodes · 256 GPUs</text>`;
+ const tiers=[['Amazon S3',20],['Lustre / WekaFS',215],['NVMe cache',410],['GPU via GDS',605]];
+ $('#st').innerHTML=tiers.map(([t,x],i)=>`<rect x="${x}" y="340" width="175" height="40" rx="8" fill="#2a1f1c" stroke="#ff7a59"/><text x="${x+87}" y="365" text-anchor="middle" style="fill:#ffd2c4">${t}</text>${i<3?`<path d="M${x+178} 360 h14" stroke="#ff7a59" stroke-width="2" marker-end=""/><text x="${x+186}" y="364" style="fill:#ff7a59">›</text>`:''}`).join('')+`<text x="20" y="404">Storage path — checkpoints flow back to object storage</text>`;
+}
+$('#ft').innerHTML=FS.map(f=>`<button type="button" role="tab" id="ft-${f.id}" data-id="${f.id}" aria-selected="false">${f.n}</button>`).join('');
+function showF(id){const f=FS.find(x=>x.id===id);
+ $('#fd').innerHTML=`<h3>${f.n}</h3><ul>${f.b.map(x=>`<li>${x}</li>`).join('')}</ul>${f.q?`<div class="quote">${f.q}</div>`:''}`;
+ document.querySelectorAll('#ft button').forEach(b=>b.setAttribute('aria-selected',b.dataset.id===id));
+ const s=$('#fsvg');s.classList.add('dim');s.querySelectorAll('.z').forEach(g=>g.classList.toggle('on',f.z.includes(g.dataset.z)));}
+$('#ft').addEventListener('click',e=>{const b=e.target.closest('button');if(b)showF(b.dataset.id)});
+showF('fab');
+
+// work
+$('#pg').innerHTML=PR.map(([t,d,u,h])=>`<div class="pc"><h3>${t}</h3><p>${d}</p>${u?`<a href="${u}" target="_blank" rel="noopener noreferrer">${h}</a>`:''}</div>`).join('');
+$('#pp').innerHTML=PP.map(([t,d])=>`<div><b>${t}</b><span>${d}</span></div>`).join('');
+$('#clients').innerHTML=CLI.map(([g,l])=>`<div class="cg2"><h4>${g} <small>${l.length}</small></h4><div class="cl2">${l.map(c=>`<span>${c}</span>`).join('')}</div></div>`).join('');
+
+$('#cp').addEventListener('click',async e=>{try{await navigator.clipboard.writeText('rajmarsmarni@gmail.com');e.target.textContent='Copied'}catch(x){e.target.textContent='Select the address to copy'}setTimeout(()=>e.target.textContent='Copy email',2200)});
+
+// ---- terminal
+let ttyTok=0;const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ttyLines=l=>[['$ ','whoami --lens '+l.id],['','mars — '+l.r],['$ ','kubectl get layers -l lens='+l.id],['',l.L.map(id=>byId[id].n).join(' · ')],['$ ','']];
+const ttyEsc=t=>t.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function sizeTTY(){
+ const el=$('#tty');if(!el||!el.offsetWidth)return;
+ const c=el.cloneNode(false);c.removeAttribute('id');
+ c.style.cssText='position:absolute;left:-9999px;top:0;visibility:hidden;height:auto;min-height:0;width:'+el.offsetWidth+'px';
+ el.parentNode.appendChild(c);let h=0;
+ LENS.forEach(l=>{c.innerHTML=ttyLines(l).map(([p,t])=>(p?'<span class="pr">'+p+'</span>':'<span class="ok">✓ </span>')+ttyEsc(t)).join('\n')+'<span class="cur"></span>';h=Math.max(h,c.offsetHeight)});
+ c.remove();el.style.height=h+'px';
+}
+function sizeHeroText(){
+ [['#lrole','r'],['#lsum','s']].forEach(([q,k])=>{const el=$(q);const keep=el.textContent;el.style.minHeight='0';let h=0;
+  LENS.forEach(l=>{el.textContent=l[k];h=Math.max(h,el.offsetHeight)});el.textContent=keep;el.style.minHeight=h+'px'});
+}
+function tty(l){
+ const tok=++ttyTok,el=$('#tty');
+ const lines=ttyLines(l);
+ const esc=t=>t.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+ const paint=(n,partial)=>{let h='';lines.forEach(([p,t],i)=>{if(i>n)return;const txt=i===n?t.slice(0,partial):t;h+=(p?`<span class="pr">${p}</span>`:'<span class="ok">✓ </span>')+esc(txt)+(i<n?'\n':'')});el.innerHTML=h+'<span class="cur"></span>'};
+ if(RM){paint(lines.length-1,0);return}
+ let i=0,c=0;(function step(){if(tok!==ttyTok)return;const [p,t]=lines[i];
+  if(!p){paint(i,t.length);i++;c=0;return setTimeout(step,260)}
+  paint(i,c);if(c<t.length){c++;return setTimeout(step,28)}
+  if(i<lines.length-1){i++;c=0;setTimeout(step,200)}})();
+}
+
+// ---- progress, scroll-spy, status bar, sections list
+const SEC=[['top','Overview'],['stack','The stack'],['clouds','Clouds'],['data','Data'],['experience','Experience'],['factory','AI factory'],['work','Work'],['edu','Education'],['contact','Contact']];
+$('#toc').innerHTML=SEC.map(([id,n])=>`<a href="#${id}" data-s="${id}">${n}</a>`).join('');
+document.querySelectorAll('main h2, section h2').forEach(h=>{const s=h.closest('section');if(s&&s.id)h.insertAdjacentHTML('beforeend',`<a class="hk" href="#${s.id}" aria-label="Link to this section">#</a>`)});
+{const w=document.body.innerText.split(/\s+/).length;$('#rt').textContent='~'+Math.max(1,Math.round(w/230))+' min read'}
+let lock=null,ticking=false;
+['wheel','touchmove'].forEach(ev=>addEventListener(ev,()=>{lock=null},{passive:true}));
+addEventListener('keydown',e=>{if(/Arrow|Page|Home|End|^ $/.test(e.key))lock=null});
+function spy(){
+ ticking=false;
+ const max=document.documentElement.scrollHeight-innerHeight,y=scrollY,p=max>0?Math.min(1,y/max):0;
+ const f=$('#pgf'),t=$('#pgt');f.style.width=(p*100)+'%';t.style.left=(p*100)+'%';t.classList.toggle('on',p>0.005&&p<0.995);
+ $('#pct').textContent=Math.round(p*100)+'%';$('#topb').classList.toggle('on',y>400);
+ let cur='top';for(const [id] of SEC){const el=document.getElementById(id);if(el&&el.getBoundingClientRect().top<=130)cur=id}
+ if(p>=0.995)cur=SEC[SEC.length-1][0];if(lock)cur=lock;
+ document.querySelectorAll('#nl a').forEach(a=>a.classList.toggle('act',a.getAttribute('href')==='#'+cur));
+ document.querySelectorAll('#toc a').forEach(a=>a.classList.toggle('act',a.dataset.s===cur));
+ const loc=$('#loc');loc.textContent='raj-mars-marni / ';const em=document.createElement('em');em.textContent=SEC.find(s=>s[0]===cur)[1].toLowerCase();loc.appendChild(em);
+}
+addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(spy)}},{passive:true});addEventListener('resize',spy);
+document.addEventListener('click',e=>{const a=e.target.closest('#nl a,#toc a,.hk');if(!a)return;const id=a.getAttribute('href').slice(1);if(SEC.some(s=>s[0]===id)){lock=id;setTimeout(spy,0)}});
+$('#topb').addEventListener('click',()=>{lock=null;scrollTo({top:0,behavior:RM?'auto':'smooth'})});
+
+// ---- reveal on scroll
+if('IntersectionObserver' in window&&!RM){
+ const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.remove('pre');io.unobserve(en.target)}}),{rootMargin:'0px 0px -8% 0px'});
+ document.querySelectorAll('.pnl,.cg,.gen,.dx>div,.fg,.pc,.pp>div,.eg>div,.cwrap>*').forEach(el=>{el.classList.add('rv');if(el.getBoundingClientRect().top>innerHeight)el.classList.add('pre');io.observe(el)});
+}
+
+// ---- site search
+const IDX=[];
+LY.forEach(l=>{l.g.forEach(([g,it])=>it.forEach(x=>{const n=Array.isArray(x)?x[0]:x;IDX.push({k:'Skills',t:n,s:l.n+(Array.isArray(x)?' · familiarity':''),go:()=>{showLayer(l.id);go('stack')}})}))});
+JOBS.forEach(j=>j.p.forEach(([h,,b])=>{IDX.push({k:'Experience',t:h,s:j.o+' · '+j.dt,go:()=>go('experience')});b.forEach(x=>IDX.push({k:'Experience',t:x,s:j.o+' — '+h,go:()=>{go('experience');document.querySelectorAll('#jobs details').forEach(d=>{if(d.textContent.includes(x.slice(0,40)))d.open=true})}}))}));
+CL.forEach((c,i)=>{IDX.push({k:'Clouds',t:c.n,s:c.d,go:()=>{showCloud(i);go('clouds')}});c.s.forEach(x=>{const n=Array.isArray(x)?x[0]:x;IDX.push({k:'Clouds',t:n,s:c.n,go:()=>{showCloud(i);go('clouds')}})})});
+FS.forEach(f=>IDX.push({k:'AI factory',t:f.n,s:f.b[0],go:()=>{showF(f.id);go('factory')}}));
+PP.forEach(([t,d])=>IDX.push({k:'Papers',t,s:d,go:()=>go('work')}));
+PR.forEach(([t,d])=>IDX.push({k:'Projects',t,s:d,go:()=>go('work')}));
+LENS.forEach(l=>IDX.push({k:'Lenses',t:l.n,s:l.r,go:()=>{setLens(l.id,true);go('top')}}));
+function go(id){$('#sm').classList.remove('open');lock=id;document.getElementById(id).scrollIntoView({behavior:RM?'auto':'smooth'});setTimeout(spy,50)}
+let hits=[],hi=0;
+const he=t=>t.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function srch(){
+ const v=$('#sq').value.trim().toLowerCase();const r=$('#sres');
+ if(v.length<2){hits=[];r.innerHTML='<p class="gh">Type at least two letters. Try “RDMA”, “Bedrock”, “Panasonic” or “Terraform”.</p>';return}
+ hits=IDX.filter(o=>(o.t+' '+o.s).toLowerCase().includes(v)).slice(0,60);hi=0;
+ if(!hits.length){r.innerHTML=`<p class="gh">No results for “${he(v)}”.</p>`;return}
+ const mk=t=>{const i=t.toLowerCase().indexOf(v);return i<0?he(t):he(t.slice(0,i))+'<mark>'+he(t.slice(i,i+v.length))+'</mark>'+he(t.slice(i+v.length))};
+ let last='',h='';hits.forEach((o,i)=>{if(o.k!==last){h+=`<div class="gh">${o.k}</div>`;last=o.k}h+=`<button type="button" data-i="${i}" class="${i===0?'hl':''}">${mk(o.t)}<small>${he(o.s)}</small></button>`});r.innerHTML=h;
+}
+function openS(){$('#sm').classList.add('open');$('#sq').value='';srch();setTimeout(()=>$('#sq').focus(),20)}
+$('#sbtn').addEventListener('click',openS);
+$('#sq').addEventListener('input',srch);
+$('#sres').addEventListener('click',e=>{const b=e.target.closest('button');if(b)hits[+b.dataset.i].go()});
+$('#sm').addEventListener('click',e=>{if(e.target.id==='sm')$('#sm').classList.remove('open')});
+document.addEventListener('keydown',e=>{
+ const open=$('#sm').classList.contains('open');
+ if(!open&&((e.key==='/'&&!/input|textarea/i.test(document.activeElement.tagName))||(e.key.toLowerCase()==='k'&&(e.ctrlKey||e.metaKey)))){e.preventDefault();openS();return}
+ if(!open)return;
+ if(e.key==='Escape'){$('#sm').classList.remove('open');$('#sbtn').focus()}
+ else if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(!hits.length)return;hi=(hi+(e.key==='ArrowDown'?1:-1)+hits.length)%hits.length;document.querySelectorAll('#sres button').forEach(b=>b.classList.toggle('hl',+b.dataset.i===hi));document.querySelector(`#sres button[data-i="${hi}"]`).scrollIntoView({block:'nearest'})}
+ else if(e.key==='Enter'&&hits[hi]){e.preventDefault();hits[hi].go()}
+});
+
+// ---- lens tour: auto-advance with dots
+const dots=$('#dots');let auto=!RM;
+dots.innerHTML=LENS.map(l=>`<button type="button" data-id="${l.id}" aria-label="Show lens: ${l.n}"><i><b></b></i></button>`).join('');
+if(!auto)dots.classList.add('stop');
+function markDots(){document.querySelectorAll('#dots button').forEach(b=>{const on=b.dataset.id===lens.id;b.classList.toggle('on',on);b.setAttribute('aria-current',on?'true':'false');const f=b.querySelector('b');f.style.animation='none';void f.offsetWidth;f.style.animation=''})}
+function stopTour(){auto=false;dots.classList.add('stop')}
+dots.addEventListener('animationend',()=>{if(!auto)return;const i=LENS.findIndex(l=>l.id===lens.id);setLens(LENS[(i+1)%LENS.length].id,false)});
+dots.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;stopTour();setLens(b.dataset.id,true)});
+$('#lens').addEventListener('click',e=>{if(e.target.closest('button'))stopTour()});
+['#lens','#dots'].forEach(q=>{const el=$(q);el.addEventListener('mouseenter',()=>dots.classList.add('pause'));el.addEventListener('mouseleave',()=>dots.classList.remove('pause'));el.addEventListener('focusin',()=>dots.classList.add('pause'));el.addEventListener('focusout',()=>dots.classList.remove('pause'))});
+if('IntersectionObserver' in window){const heroIO=new IntersectionObserver(es=>dots.classList.toggle('off',!es[0].isIntersecting),{threshold:0.35});heroIO.observe($('#top'))}
+
+// ---- keyboard: random keys light up like someone typing
+{const kb=document.querySelector('.kb');
+ if(kb&&!RM){
+  const keys=[...kb.querySelectorAll('g rect:not(.sp)')],sp=kb.querySelector('g rect.sp');
+  let vis=true,t=null;
+  const hit=k=>{k.classList.add('on');setTimeout(()=>k.classList.remove('on'),90+Math.random()*60)};
+  const step=()=>{if(!vis){t=null;return}
+   const r=Math.random();
+   if(r<0.12&&sp)hit(sp);else hit(keys[Math.floor(Math.random()*keys.length)]);
+   const d=Math.random()<0.07?500+Math.random()*700:70+Math.random()*150;
+   t=setTimeout(step,d)};
+  if('IntersectionObserver' in window){const kbIO=new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis&&!t)step()});kbIO.observe(kb)}else step();
+ }}
+
+const fromHash=()=>{const h=location.hash.slice(1);if(LENS.some(l=>l.id===h)){stopTour();setLens(h,false)}};
+window.addEventListener('hashchange',fromHash);
+const sizeAll=()=>{sizeTTY();sizeHeroText()};
+sizeAll();
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(sizeAll);
+{let lastW=0;const ttyRO=new ResizeObserver(()=>{const w=$('#tty').offsetWidth;if(w!==lastW){lastW=w;sizeAll()}});ttyRO.observe($('#tty'))}
+if(LENS.some(l=>l.id===location.hash.slice(1)))stopTour();
+setLens(LENS.some(l=>l.id===location.hash.slice(1))?location.hash.slice(1):LENS[0].id,false);
+spy();
+}
+</script>
+</body>
+</html>

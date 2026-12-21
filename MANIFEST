@@ -1,0 +1,7 @@
+site=rajmarsmarni
+domain=rajmarsmarni.com
+version=2026.12.21-1
+source=ubuntu-s-2vcpu-4gb-120gb-intel-sfo3:/var/www/rajmarsmarni
+packed=2026-12-21T03:06:43Z
+files=5
+bytes=541582

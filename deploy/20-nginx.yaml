@@ -1,0 +1,13 @@
+# Written by tools/render.py from site/ and tools/site.json; do not edit by hand.
+---
+{
+ "apiVersion": "v1",
+ "kind": "ConfigMap",
+ "metadata": {
+  "name": "rajmarsmarni-nginx",
+  "namespace": "rajmarsmarni"
+ },
+ "data": {
+  "default.conf": "server_tokens off;\n# pictures, styles, scripts and documents may be kept an hour; pages are checked every time\nmap $uri $site_cache {\n  ~*\\.(css|js|png|jpe?g|webp|gif|svg|ico|woff2?|pdf|m4a|mp3|mp4)$  \"public, max-age=3600\";\n  default  \"no-cache\";\n}\nserver {\n  listen 8080;\n  server_name _;\n  root /usr/share/nginx/html;\n  index index.html;\n  absolute_redirect off;\n\n  # set once here, and no add_header in any location below, so every answer carries them\n  add_header Cache-Control $site_cache always;\n  add_header X-Content-Type-Options \"nosniff\" always;\n  add_header X-Frame-Options \"DENY\" always;\n  add_header Referrer-Policy \"strict-origin-when-cross-origin\" always;\n  add_header Permissions-Policy \"camera=(), microphone=(), geolocation=()\" always;\n  add_header Strict-Transport-Security \"max-age=31536000\" always;\n  add_header Content-Security-Policy \"default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'\" always;\n\n  location = /healthz { access_log off; default_type text/plain; return 200 \"ok\\n\"; }\n  location / {\n    try_files $uri $uri/ =404;\n  }\n}\n"
+ }
+}
