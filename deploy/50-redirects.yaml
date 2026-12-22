@@ -1,0 +1,42 @@
+# Written by tools/render.py from site/ and tools/site.json; do not edit by hand.
+---
+{
+ "apiVersion": "gateway.networking.k8s.io/v1",
+ "kind": "HTTPRoute",
+ "metadata": {
+  "name": "rajmarsmarni-redirect-rajmarni",
+  "namespace": "rajmarsmarni"
+ },
+ "spec": {
+  "parentRefs": [
+   {
+    "name": "polyclave",
+    "namespace": "polyclave-gateway",
+    "sectionName": "https-rajmarni"
+   },
+   {
+    "name": "polyclave",
+    "namespace": "polyclave-gateway",
+    "sectionName": "https-rajmarni-www"
+   }
+  ],
+  "hostnames": [
+   "rajmarni.com",
+   "www.rajmarni.com"
+  ],
+  "rules": [
+   {
+    "filters": [
+     {
+      "type": "RequestRedirect",
+      "requestRedirect": {
+       "scheme": "https",
+       "hostname": "rajmarsmarni.com",
+       "statusCode": 301
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

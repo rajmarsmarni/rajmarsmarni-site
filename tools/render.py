@@ -18,6 +18,9 @@ Plain manifests, no templating: what is written is exactly what runs.
                         a disruption budget); a change to any page or setting rolls the pods
   40-routes.yaml        <domain> and www.<domain> at the Gateway, on the listeners only this
                         namespace may use
+  50-redirects.yaml     (only with "redirects" in site.json) each listed domain and its www name
+                        answer with a permanent redirect (301) to https://<domain>, path and query
+                        kept; the Gateway answers it, no pod involved
 
 Storage:
   configmaps   the pages travel with the manifests (Argo CD applies them from Git)
@@ -267,6 +270,17 @@ def render():
                                 {**GATEWAY, "sectionName": f"https-{NAME}-www"}],
                  "hostnames": [DOMAIN, f"www.{DOMAIN}"],
                  "rules": [{"backendRefs": [{"name": APP, "port": 80}]}]}}]
+    redirects = CFG.get("redirects", [])
+    if redirects:
+        docs["50-redirects.yaml"] = [{
+            "apiVersion": "gateway.networking.k8s.io/v1", "kind": "HTTPRoute",
+            "metadata": meta(f"{NAME}-redirect-{r.split('.')[0]}"),
+            "spec": {"parentRefs": [{**GATEWAY, "sectionName": f"https-{r.split('.')[0]}"},
+                                    {**GATEWAY, "sectionName": f"https-{r.split('.')[0]}-www"}],
+                     "hostnames": [r, f"www.{r}"],
+                     "rules": [{"filters": [{"type": "RequestRedirect",
+                                             "requestRedirect": {"scheme": "https", "hostname": DOMAIN, "statusCode": 301}}]}]}}
+            for r in redirects]
     head = "# Written by tools/render.py from site/ and tools/site.json; do not edit by hand.\n"
     return {name: head + dump(d) for name, d in docs.items()}, len(files()), len(buckets), digest.hexdigest()
 
